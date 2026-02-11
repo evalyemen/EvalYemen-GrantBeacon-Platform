@@ -1,0 +1,7 @@
+{
+  "name": "EvalYemen GrantBeacon",
+  "description": "A comprehensive grant discovery platform for NGOs, leveraging Gemini AI and Google Search to find current and upcoming funding, technical support, and asset grants worldwide.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
